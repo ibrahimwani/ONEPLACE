@@ -107,6 +107,8 @@ nav {
 }
 .text-box h1 {
   color: cadetblue;
+  color: rgb(247, 147, 6);
+  /* border: 2px solid black; */
   font-size: 75px;
   font-weight: 800;
 }
@@ -119,6 +121,7 @@ nav {
 .text-box .btn {
   margin-top: 20px;
   padding: 10px 20px;
+  border: 2px solid rgb(247, 147, 6);
 }
 nav .bi {
   display: none;
