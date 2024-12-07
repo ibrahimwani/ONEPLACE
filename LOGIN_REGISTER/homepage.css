@@ -19,7 +19,7 @@ nav {
   padding: 12px;
   width: 100%;
   border-bottom: 2px solid floralwhite;
-  z-index: 1000;
+  /* z-index: 1000; */
 }
 
 .logo img {
@@ -107,10 +107,15 @@ nav {
 }
 .text-box h1 {
   color: cadetblue;
-  color: rgb(247, 147, 6);
+  /* color: rgb(247, 147, 6); */
   /* border: 2px solid black; */
   font-size: 75px;
   font-weight: 800;
+  text-shadow: 
+  -2px -2px 0 rgb(255, 255, 255),
+  2px -2px 0 rgb(255, 255, 255),
+  -2px 2px 0 rgb(255, 255, 255),
+  2px 2px 0 rgb(255, 255, 255);
 }
 .text-box p {
   color: #fff;
