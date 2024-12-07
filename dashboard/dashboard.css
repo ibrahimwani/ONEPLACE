@@ -9,7 +9,7 @@ body {
   font-family: "Poppins", Arial, sans-serif;
   display: flex;
   height: 100vh;
-  background: url("banner4.png") no-repeat center/cover;
+  background: url("/ONEPLACE2/images/banner4.png") no-repeat center/cover;
   overflow: hidden;
   backdrop-filter: blur(50px);
 }

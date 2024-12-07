@@ -6,7 +6,7 @@
 }
 body {
   font-family: "Poppins", Arial, sans-serif;
-  background: url(banner4.png) no-repeat center/cover;
+  background: url(/ONEPLACE2/images/banner4.png) no-repeat center/cover;
   backdrop-filter: blur(50px);
 }
 nav {
