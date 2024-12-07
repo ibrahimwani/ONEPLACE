@@ -19,27 +19,33 @@ nav {
   padding: 12px;
   width: 100%;
   border-bottom: 2px solid floralwhite;
-  /* z-index: 1000; */
+  z-index: 1000;
 }
 
 .logo img {
   width: 200px;
 }
-
+.outer_log_sig {
+  /* padding: 10px 20px; */
+  border-radius: 24px;
+  border: 2px solid white;
+  /* width: 150px; */
+}
 .userAuth {
   display: flex;
-  /* flex-wrap: wrap; */
-  /* gap: 10px; */
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .userAuth button {
-  border: 2px solid white;
+  /* border: 2px solid white; */
+  border: none;
   background: inherit;
   color: white;
   padding: 10px 20px;
   border-radius: 24px;
   width: 150px;
-  margin-right: 10px;
+  /* margin-right: 10px; */
   position: relative; /* Enables pseudo-element positioning */
   overflow: hidden; /* Ensures animation stays inside button bounds */
   transition: all 0.9s ease-in-out; /* Smooth animation for hover and focus */
@@ -47,7 +53,7 @@ nav {
 
 /* Add wave animation using ::before pseudo-element */
 .userAuth button::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: -100%; /* Start outside the button */
@@ -67,7 +73,7 @@ nav {
   background: white; /* Changes background color on hover */
   color: black; /* Changes text color on hover */
   transform: scale(1.1); /* Slightly enlarges the button */
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Adds shadow for depth */
+  /* box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); Adds shadow for depth */
   cursor: pointer; /* Changes cursor to pointer */
 }
 
@@ -111,11 +117,8 @@ nav {
   /* border: 2px solid black; */
   font-size: 75px;
   font-weight: 800;
-  text-shadow: 
-  -2px -2px 0 rgb(255, 255, 255),
-  2px -2px 0 rgb(255, 255, 255),
-  -2px 2px 0 rgb(255, 255, 255),
-  2px 2px 0 rgb(255, 255, 255);
+  text-shadow: -2px -2px 0 rgb(255, 255, 255), 2px -2px 0 rgb(255, 255, 255),
+    -2px 2px 0 rgb(255, 255, 255), 2px 2px 0 rgb(255, 255, 255);
 }
 .text-box p {
   color: #fff;
@@ -279,11 +282,11 @@ footer {
   padding-top: 10px;
 }
 .footer_Bottom_Bar img {
-    width: 85px;
+  width: 85px;
   /* margin-top: 2px; */
 }
 .footer_Bottom_Bar span {
-    font-size: 20px;
+  font-size: 20px;
 }
 /* .footer .icons{
     margin-top: 20px;
