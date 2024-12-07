@@ -28,8 +28,8 @@ nav {
 
 .userAuth {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  /* flex-wrap: wrap; */
+  /* gap: 10px; */
 }
 
 .userAuth button {
