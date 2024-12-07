@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteShare - Share and Upload Notes</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    /* Header Section */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: #ffddd2;
+    }
+
+    .header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .header .auth-btn {
+      margin-left: 10px;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 4px;
+      background-color: #6d6875;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    .header .auth-btn:hover {
+      background-color: #4a4e69;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background-color: #6d6875;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-image {
+      max-width: 300px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    .cta-btn {
+      background-color: #ffbe0b;
+      color: #000;
+      border: none;
+      border-radius: 4px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .cta-btn:hover {
+      background-color: #faa307;
+    }
+
+    /* Tutorial Section */
+    .tutorial {
+      background-color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .tutorial h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .tutorial p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* Footer Section */
+    .footer {
+      background-color: #ffddd2;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    .footer p {
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    .footer nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #6d6875;
+      font-size: 0.9rem;
+    }
+
+    .footer nav a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <div class="logo">NoteShare</div>
+    <nav>
+      <button class="auth-btn">Sign In</button>
+      <button class="auth-btn">Sign Up</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <img src="hero-image-placeholder.jpg" alt="Educational collaboration" class="hero-image">
+      <button class="cta-btn" onclick="getStarted()">Get Started</button>
+    </div>
+  </section>
+
+  <!-- Tutorial Section -->
+  <section class="tutorial">
+    <h2>Tutorial</h2>
+    <p>Learn how to share and upload your notes in just a few clicks!</p>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <p>&copy; 2024 NoteShare. All rights reserved.</p>
+    <nav>
+      <a href="#">Contact Us</a>
+      <a href="#">FAQ</a>
+      <a href="#">Terms of Service</a>
+    </nav>
+  </footer>
+
+  <script>
+    // Handle "Get Started" button click
+    function getStarted() {
+      alert('Welcome to NoteShare! Start by signing up or signing in.');
+      // You can redirect to another page if needed
+      // window.location.href = '/signup';
+    }
+  </script>
+</body>
+</html>

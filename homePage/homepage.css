@@ -25,56 +25,50 @@ nav {
 .logo img {
   width: 200px;
 }
-.outer_log_sig {
-  /* padding: 10px 20px; */
-  border-radius: 24px;
-  border: 2px solid white;
-  /* width: 150px; */
-}
+
 .userAuth {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  /* flex-wrap: wrap; */
+  /* gap: 10px; */
 }
 
 .userAuth button {
-  /* border: 2px solid white; */
-  border: none;
+  border: 2px solid white;
   background: inherit;
   color: white;
   padding: 10px 20px;
   border-radius: 24px;
   width: 150px;
-  /* margin-right: 10px; */
-  position: relative; /* Enables pseudo-element positioning */
-  overflow: hidden; /* Ensures animation stays inside button bounds */
-  transition: all 0.9s ease-in-out; /* Smooth animation for hover and focus */
+  margin-right: 10px;
+  position: relative; 
+  overflow: hidden; 
+  transition: all 0.3s ease-in-out; 
 }
 
 /* Add wave animation using ::before pseudo-element */
 .userAuth button::before {
-  content: "";
+  content: '';
   position: absolute;
   top: 0;
-  left: -100%; /* Start outside the button */
+  left: -100%; 
   width: 100%;
   height: 100%;
-  /* background: rgba(255, 255, 255, 0.2); Subtle white overlay */
-  transform: skewX(-45deg); /* Angled effect */
+  background: rgba(255, 255, 255, 0.2); 
+  transform: skewX(-45deg); 
   z-index: 0;
-  transition: transform 0.9s ease; /* Smooth movement */
+  transition: transform 0.3s ease;
 }
 
 .userAuth button:hover::before {
-  transform: translateX(200%); /* Moves across the button */
+  transform: translateX(200%); 
 }
 
 .userAuth button:hover {
-  background: white; /* Changes background color on hover */
-  color: black; /* Changes text color on hover */
-  transform: scale(1.1); /* Slightly enlarges the button */
-  /* box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); Adds shadow for depth */
-  cursor: pointer; /* Changes cursor to pointer */
+  background: white;
+  color: black; 
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  cursor: pointer; 
 }
 
 /* Focus state for keyboard navigation */
@@ -112,13 +106,16 @@ nav {
   border-bottom: 2px solid white;
 }
 .text-box h1 {
-  color: cadetblue;
+  color: rgb(0, 0, 0);
   /* color: rgb(247, 147, 6); */
   /* border: 2px solid black; */
   font-size: 75px;
   font-weight: 800;
-  text-shadow: -2px -2px 0 rgb(255, 255, 255), 2px -2px 0 rgb(255, 255, 255),
-    -2px 2px 0 rgb(255, 255, 255), 2px 2px 0 rgb(255, 255, 255);
+  text-shadow: 
+  -2px -2px 0 rgb(255, 255, 255),
+  2px -2px 0 rgb(255, 255, 255),
+  -2px 2px 0 rgb(255, 255, 255),
+  2px 2px 0 rgb(255, 255, 255);
 }
 .text-box p {
   color: #fff;
@@ -282,11 +279,11 @@ footer {
   padding-top: 10px;
 }
 .footer_Bottom_Bar img {
-  width: 85px;
+    width: 85px;
   /* margin-top: 2px; */
 }
 .footer_Bottom_Bar span {
-  font-size: 20px;
+    font-size: 20px;
 }
 /* .footer .icons{
     margin-top: 20px;
