@@ -1,0 +1,27 @@
+/* global.css */
+:root {
+  --primary-color: #3b82f6;
+  --text-main: #333333;
+  --bg-light: #f3f4f6;
+  --font-main: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--bg-light);
+  color: var(--text-main);
+}
+
+/* Base styles for forms to reduce duplication */
+.input-group, .input-box {
+  margin-bottom: 15px;
+}
+
+.input-box input, .input-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: var(--font-main);
+}

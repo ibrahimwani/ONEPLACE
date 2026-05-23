@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% block title %}OnePlace - Profile Details{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css') }}" />
+{% endblock %}
+
+{% block navbar %}
+<nav class="navbar">
+  <div class="navbar-item home">
+    <a href="{{ url_for('index') }}" class="navbar-link">Home</a>
+  </div>
+  <div class="navbar-item logout">
+    <a href="{{ url_for('dashboard') }}" class="navbar-link">Dashboard</a>
+  </div>
+</nav>
+{% endblock %}
+
+{% block footer %}{% endblock %}
+
+{% block content %}
+<div class="container">
+  <div class="profile-header-section">
+    <div class="profile-picture-container">
+      <input
+        type="file"
+        id="profile-picture"
+        style="display: none"
+        onchange="previewProfilePicture(event)"
+      />
+      <i
+        class="fas fa-pencil-alt edit-icon"
+        onclick="document.getElementById('profile-picture').click();"
+      ></i>
+    </div>
+    <div class="profile-header">
+      <u><h1>Profile Details</h1></u>
+    </div>
+  </div>
+
+  <div class="details">
+    <div class="input-field">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" readonly />
+    </div>
+    <div class="input-field">
+      <label for="mobile">Mobile No:</label>
+      <input type="text" id="mobile" placeholder="Enter your mobile number" readonly />
+    </div>
+    <div class="input-field">
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" readonly />
+    </div>
+    <div class="input-field">
+      <label for="city">Role : </label>
+      <input type="text" id="city" placeholder="Enter your role" readonly />
+    </div>
+    <div class="input-field">
+      <label for="DOB">Date of birth (DOB):</label>
+      <input type="text" id="DOB" placeholder="Enter your DOB" readonly />
+    </div>
+    <div class="input-field">
+      <label for="Gender">Gender:</label>
+      <input type="text" id="Gender" placeholder="Enter your gender" readonly />
+    </div>
+    <div class="input-field">
+      <label for="semester">Semester:</label>
+      <input type="text" id="semester" placeholder="Enter your semester" readonly />
+    </div>
+  </div>
+
+  <a href="#" class="edit-btn" onclick="openEditModal()">Edit Profile</a>
+
+  <!-- Modal for Editing Profile -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeEditModal()">&times;</span>
+      <h2>Edit Profile</h2>
+      <form id="editProfileForm">
+        <div class="input-field">
+          <label for="editName">Name:</label>
+          <input type="text" id="editName" placeholder="Enter your name" />
+        </div>
+        <div class="input-field">
+          <label for="editMobile">Mobile No:</label>
+          <input type="text" id="editMobile" placeholder="Enter your mobile number" />
+        </div>
+        <div class="input-field">
+          <label for="editEmail">Email:</label>
+          <input type="email" id="editEmail" placeholder="Enter your email" />
+        </div>
+        <div class="input-field">
+          <label for="editCity">City:</label>
+          <input type="text" id="editCity" placeholder="Enter your city" />
+        </div>
+        <div class="input-field">
+          <label for="editDOB">Date of Birth:</label>
+          <input type="text" id="editDOB" placeholder="Enter your DOB" />
+        </div>
+        <div class="input-field">
+          <label for="editGender">Gender:</label>
+          <input type="text" id="editGender" placeholder="Enter your gender" />
+        </div>
+        <div class="input-field">
+          <label for="editSemester">Semester:</label>
+          <input type="text" id="editSemester" placeholder="Enter your semester" />
+        </div>
+        <button type="button" class="save-btn" onclick="saveProfileDetails()">Save</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/profile.js') }}"></script>
+{% endblock %}

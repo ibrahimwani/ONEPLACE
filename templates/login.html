@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}OnePlace - Login{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}" />
+{% endblock %}
+
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+
+{% block content %}
+<section class="login-container">
+  <header>
+    <b><u>Member login </u></b>
+  </header>
+  <form action="{{ url_for('login') }}" method="POST" class="login-form">
+    <div class="input-group">
+      <i class="fas fa-envelope"></i>
+      <label for="username">Username:</label>
+      <input type="text" name="username" id="username" required><br><br>
+    </div>
+    <div class="input-group">
+      <i class="fas fa-lock"></i>
+      <label for="password">Password:</label>
+      <input type="password" name="password" id="password" required><br>
+    </div>
+    <div class="select-box">
+      <label for="role">Select Role:</label>
+      <select id="role" name="role" required>
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+      </select><br><br>
+    </div>
+    <button class="login-button" type="submit">Login</button>
+  </form>
+  <p>Don't have an account? <a href="{{ url_for('register') }}">Register here</a></p>
+</section>
+{% endblock %}

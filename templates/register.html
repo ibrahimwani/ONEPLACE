@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block title %}OnePlace - Register{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/register.css') }}" />
+{% endblock %}
+
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+
+{% block content %}
+<section class="container">
+  <header>
+    <b><u>Registration Form</u></b>
+  </header>
+  
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <div id="flash-messages">
+        {% for category, message in messages %}
+        <p class="{{ category }}">{{ message }}</p>
+        {% endfor %}
+    </div>
+    {% endif %}
+  {% endwith %}
+
+  <form action="{{ url_for('register') }}" method="POST" class="form" id="registrationform">
+    <div class="input-box">
+      <label for="username">Username:</label>
+      <input type="text" name="username" id="username" required />
+      <span id="usernameError" style="color: red"></span>
+    </div>
+    <div class="input-box">
+      <label for="password">Password:</label>
+      <input type="password" name="password" id="password" required />
+      <span id="passwordError" style="color: red"></span>
+    </div>
+    <div class="input-box">
+      <label for="email">Email:</label>
+      <input type="email" name="email" id="email" required />
+      <span id="emailError" style="color: red"></span>
+    </div>
+    <div class="input-box">
+      <label for="phone_number">Phone Number:</label>
+      <input type="number" name="phone_number" id="phone_number" required />
+      <span id="phone_numberError" style="color: red"></span>
+    </div>
+
+    <div class="input-box">
+      <label for="birth_date">Birth Date:</label>
+      <input type="date" name="birth_date" id="birth_date" required />
+    </div>
+
+    <div class="gender-box">
+      <h3>Gender</h3>
+      <div class="gender-option">
+        <div class="gender">
+          <input type="radio" id="check-male" name="gender" value="Male" checked />
+          <label for="check-male">Male</label>
+        </div>
+        <div class="gender">
+          <input type="radio" id="check-female" name="gender" value="Female" />
+          <label for="check-female">Female</label>
+        </div>
+        <div class="gender">
+          <input type="radio" id="check-other" name="gender" value="Other" />
+          <label for="check-other">Prefer not to say</label>
+        </div>
+      </div>
+    </div>
+    <div class="select-box">
+      <label for="role">Choose your role:</label>
+      <select id="role" name="role" required>
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+      </select>
+    </div>
+
+    <button type="submit" id="submitBtn">Register</button>
+  </form>
+
+  <p>Already have an account? <a href="{{ url_for('login') }}">Login here</a></p>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/register.js') }}"></script>
+{% endblock %}
